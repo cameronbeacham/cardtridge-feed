@@ -4,9 +4,23 @@
   "description": "Cartridges from the Cardtridge TikTok series: a new thing to memorize every week.",
   "featured": {
     "label": "THIS WEEK",
-    "id": "elements-by-number"
+    "id": "retro-inventions"
   },
   "cartridges": [
+    {
+      "id": "retro-inventions",
+      "title": "Retro Inventions",
+      "description": "101 everyday inventions, from the telephone to the MP3 player. Name the year each one arrived.",
+      "category": "History",
+      "tags": [
+        "starter",
+        "retro",
+        "history"
+      ],
+      "cards": 101,
+      "updated": "2026-12-14",
+      "url": "cartridges/retro-inventions.cartridge"
+    },
     {
       "id": "elements-by-number",
       "title": "The Periodic Table: Every Element by Number",
@@ -20,19 +34,6 @@
       "cards": 236,
       "updated": "2026-12-14",
       "url": "cartridges/elements-by-number.cartridge"
-    },
-    {
-      "id": "retro-inventions",
-      "title": "Retro Inventions",
-      "description": "Everyday inventions and the decade they arrived.",
-      "category": "History",
-      "tags": [
-        "retro",
-        "history"
-      ],
-      "cards": 24,
-      "updated": "2026-12-14",
-      "url": "cartridges/retro-inventions.cartridge"
     }
   ]
 }

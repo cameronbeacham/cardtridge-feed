@@ -28,17 +28,17 @@ scripts/validate.py        checks the feed and every cartridge (Python 3, standa
   "format": "cardtridge-feed/1",
   "title": "Cardtridge",
   "description": "Cartridges from the Cardtridge TikTok series.",
-  "featured": { "label": "THIS WEEK", "id": "elements-by-number" },
+  "featured": { "label": "THIS WEEK", "id": "retro-inventions" },
   "cartridges": [
     {
-      "id": "elements-by-number",
-      "title": "The Periodic Table: Every Element by Number",
-      "description": "All 118 elements by atomic number, both ways round.",
-      "category": "Science",
-      "tags": ["chemistry", "elements"],
-      "cards": 236,
+      "id": "retro-inventions",
+      "title": "Retro Inventions",
+      "description": "101 everyday inventions. Name the year each one arrived.",
+      "category": "History",
+      "tags": ["starter", "retro", "history"],
+      "cards": 101,
       "updated": "2026-12-14",
-      "url": "cartridges/elements-by-number.cartridge"
+      "url": "cartridges/retro-inventions.cartridge"
     }
   ]
 }
@@ -71,8 +71,16 @@ scripts/validate.py        checks the feed and every cartridge (Python 3, standa
 
    The same check runs in GitHub Actions on every push. Pages publishes the change a minute or two later.
 
-When you edit a cartridge that people already have, keep each card's `id`: the app matches cards by `id`,
-so progress on unchanged cards is kept.
+When you edit a cartridge that people already have:
+
+- Keep each card's `id`. The app matches cards by `id`, so progress on matched cards is kept.
+- Keep the cartridge's `title`. When a file is imported again, the app recognizes it as an update of the
+  copy on the shelf by its title (or by the same field keys plus at least half the card ids in common).
+- Keep the field `key`s. Progress is stored per question/answer field pairing, so renaming or removing a
+  field key resets it. To rename what a player sees, change the field's `label` instead.
+
+`retro-inventions.cartridge` is also the app's built-in starter cartridge (`App/Resources/Starter/` in the
+app repo), so keep the two in step. Its answer field keeps the key `decade` (shown as "Year") for that reason.
 
 ## Content rules
 
