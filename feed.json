@@ -1,0 +1,38 @@
+{
+  "format": "cardtridge-feed/1",
+  "title": "Cardtridge",
+  "description": "Cartridges from the Cardtridge TikTok series: a new thing to memorize every week.",
+  "featured": {
+    "label": "THIS WEEK",
+    "id": "elements-by-number"
+  },
+  "cartridges": [
+    {
+      "id": "elements-by-number",
+      "title": "The Periodic Table: Every Element by Number",
+      "description": "All 118 elements by atomic number, both ways round: 26 is Iron, and Iron is 26.",
+      "category": "Science",
+      "tags": [
+        "chemistry",
+        "periodic-table",
+        "elements"
+      ],
+      "cards": 236,
+      "updated": "2026-12-14",
+      "url": "cartridges/elements-by-number.cartridge"
+    },
+    {
+      "id": "retro-inventions",
+      "title": "Retro Inventions",
+      "description": "Everyday inventions and the decade they arrived.",
+      "category": "History",
+      "tags": [
+        "retro",
+        "history"
+      ],
+      "cards": 24,
+      "updated": "2026-12-14",
+      "url": "cartridges/retro-inventions.cartridge"
+    }
+  ]
+}

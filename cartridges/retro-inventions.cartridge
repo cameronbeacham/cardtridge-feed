@@ -1,0 +1,39 @@
+{
+  "format": "cardtridge/1",
+  "title": "Retro Inventions",
+  "description": "A starter cartridge: everyday inventions and the decade they arrived. Try LEARN, then edit it or make your own with MAKE A CARTRIDGE.",
+  "author": "Cardtridge",
+  "category": "Starter",
+  "tags": ["starter", "retro", "history"],
+  "labelColor": "F59A32",
+  "fields": [
+    {"key": "invention", "label": "Invention", "type": "text", "side": "front"},
+    {"key": "decade", "label": "Decade", "type": "text", "side": "back"}
+  ],
+  "cards": [
+    {"id": "television", "invention": "Electronic television", "decade": "1920s"},
+    {"id": "bread-slicer", "invention": "Bread-slicing machine", "decade": "1920s"},
+    {"id": "frozen-food", "invention": "Quick-frozen food", "decade": "1920s"},
+    {"id": "electric-guitar", "invention": "Electric guitar", "decade": "1930s"},
+    {"id": "radar", "invention": "Radar", "decade": "1930s"},
+    {"id": "jet-engine", "invention": "Jet engine", "decade": "1930s"},
+    {"id": "microwave", "invention": "Microwave oven", "decade": "1940s"},
+    {"id": "transistor", "invention": "Transistor", "decade": "1940s"},
+    {"id": "pinball-flippers", "invention": "Pinball flippers", "decade": "1940s"},
+    {"id": "credit-card", "invention": "Credit card", "decade": "1950s"},
+    {"id": "solar-cell", "invention": "Solar cell", "decade": "1950s"},
+    {"id": "hook-and-loop", "invention": "Hook-and-loop fastener", "decade": "1950s"},
+    {"id": "laser", "invention": "Laser", "decade": "1960s"},
+    {"id": "cassette", "invention": "Cassette tape", "decade": "1960s"},
+    {"id": "mouse", "invention": "Computer mouse", "decade": "1960s"},
+    {"id": "floppy-disk", "invention": "Floppy disk", "decade": "1970s"},
+    {"id": "barcode-scanner", "invention": "Barcode checkout scanner", "decade": "1970s"},
+    {"id": "portable-cassette", "invention": "Portable cassette player", "decade": "1970s"},
+    {"id": "compact-disc", "invention": "Compact disc", "decade": "1980s"},
+    {"id": "mobile-phone", "invention": "Handheld mobile phone", "decade": "1980s"},
+    {"id": "camcorder", "invention": "Camcorder", "decade": "1980s"},
+    {"id": "web", "invention": "World Wide Web", "decade": "1990s"},
+    {"id": "text-message", "invention": "Text message", "decade": "1990s"},
+    {"id": "mp3-player", "invention": "MP3 player", "decade": "1990s"}
+  ]
+}
