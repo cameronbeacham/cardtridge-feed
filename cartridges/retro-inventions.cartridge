@@ -27,7 +27,7 @@
     {"id": "barcode-scanner", "invention": "Barcode checkout scan (first in a shop)", "decade": "1974", "say": {"decade": "nineteen seventy-four"}, "wrong": ["1969", "1972", "1979"]},
     {"id": "portable-cassette", "invention": "Portable cassette player (first released)", "decade": "1979", "say": {"decade": "nineteen seventy-nine"}, "wrong": ["1976", "1980", "1983"]},
     {"id": "compact-disc", "invention": "Compact disc (first released)", "decade": "1982", "say": {"decade": "nineteen eighty-two"}, "wrong": ["1978", "1979", "1983"]},
-    {"id": "mobile-phone", "invention": "Handheld mobile phone (first sold)", "decade": "1983", "say": {"decade": "nineteen eighty-three"}, "wrong": ["1978", "1984", "1987"]},
+    {"id": "mobile-phone", "invention": "Handheld mobile phone (approved for sale)", "decade": "1983", "say": {"decade": "nineteen eighty-three"}, "wrong": ["1978", "1984", "1987"]},
     {"id": "camcorder", "invention": "Consumer camcorder (first released)", "decade": "1983", "say": {"decade": "nineteen eighty-three"}, "wrong": ["1982", "1984", "1987"]},
     {"id": "web", "invention": "World Wide Web (opened to the public)", "decade": "1991", "say": {"decade": "nineteen ninety-one"}, "wrong": ["1989", "1990", "1993"]},
     {"id": "text-message", "invention": "Text message (first SMS sent)", "decade": "1992", "say": {"decade": "nineteen ninety-two"}, "wrong": ["1988", "1990", "1997"]},
