@@ -15,43 +15,22 @@ That URL is compiled into the app, so the repo name and the location of `feed.js
 
 ```
 feed.json                  the feed: which cartridges to offer, and which one is featured
+FORMAT.md                  the feed format, for anyone running a feed
 cartridges/*.cartridge     the cartridges themselves (the app's cardtridge/1 JSON format)
 scripts/validate.py        checks the feed and every cartridge (Python 3, standard library only)
 .github/workflows/         runs the check on every push and pull request
 .nojekyll                  tells Pages to serve the files exactly as they are
 ```
 
-## The feed format (`cardtridge-feed/1`)
+## The feed format
 
-```json
-{
-  "format": "cardtridge-feed/1",
-  "title": "Cardtridge",
-  "description": "Cartridges from the Cardtridge TikTok series.",
-  "featured": { "label": "FEATURED", "id": "retro-inventions" },
-  "cartridges": [
-    {
-      "id": "retro-inventions",
-      "title": "Retro Inventions",
-      "description": "101 everyday inventions. Name the year each one arrived.",
-      "category": "History",
-      "tags": ["starter", "retro", "history"],
-      "cards": 101,
-      "updated": "2026-12-14",
-      "url": "cartridges/retro-inventions.cartridge"
-    }
-  ]
-}
-```
+The format is defined in [FORMAT.md](FORMAT.md): every key, featured cartridges, how updates work, hosting
+and limits. Anyone can run a feed of their own in the same format. In short, for this feed:
 
-- `id` stays the same for the life of an entry. The app tracks updates by feed URL and `id`, so renaming
-  an `id` makes it a different cartridge for everyone who downloaded it.
-- `url` is relative to `feed.json` (preferred) or an absolute `https` URL. Nothing else is accepted.
-- `featured` is optional. Its `label` is shown as written, uppercased, so it can say FEATURED, THIS WEEK or anything else.
-  Its `id` must match an entry.
-- `cards` and `updated` are only for display. The downloaded file is what counts, but keep them accurate.
-- Unknown keys are ignored. An entry without `id`, `title` or `url` is skipped by the app.
-- Size limits: the feed is at most 256 KB, and each cartridge at most 5 MB.
+- Keep each entry's `id` forever. The app tracks downloads and updates by feed URL and `id`.
+- Keep `url` relative to `feed.json`.
+- Bump an entry's `updated` whenever its cartridge changes, so players see UPDATE.
+- `featured` names one entry, shown first in a highlighted panel labelled with its `label` (FEATURED).
 
 ## Adding a cartridge
 
