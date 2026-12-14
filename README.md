@@ -28,7 +28,7 @@ scripts/validate.py        checks the feed and every cartridge (Python 3, standa
   "format": "cardtridge-feed/1",
   "title": "Cardtridge",
   "description": "Cartridges from the Cardtridge TikTok series.",
-  "featured": { "label": "THIS WEEK", "id": "retro-inventions" },
+  "featured": { "label": "FEATURED", "id": "retro-inventions" },
   "cartridges": [
     {
       "id": "retro-inventions",
@@ -47,7 +47,7 @@ scripts/validate.py        checks the feed and every cartridge (Python 3, standa
 - `id` stays the same for the life of an entry. The app tracks updates by feed URL and `id`, so renaming
   an `id` makes it a different cartridge for everyone who downloaded it.
 - `url` is relative to `feed.json` (preferred) or an absolute `https` URL. Nothing else is accepted.
-- `featured` is optional. Its `label` is shown as written, uppercased, so it can say THIS WEEK or anything else.
+- `featured` is optional. Its `label` is shown as written, uppercased, so it can say FEATURED, THIS WEEK or anything else.
   Its `id` must match an entry.
 - `cards` and `updated` are only for display. The downloaded file is what counts, but keep them accurate.
 - Unknown keys are ignored. An entry without `id`, `title` or `url` is skipped by the app.
