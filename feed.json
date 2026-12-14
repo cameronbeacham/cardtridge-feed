@@ -1,7 +1,7 @@
 {
   "format": "cardtridge-feed/1",
   "title": "Cardtridge",
-  "description": "Cartridges from the Cardtridge TikTok series: a new thing to memorize every week.",
+  "description": "Cartridges from the default Cardtridge feed.",
   "featured": {
     "label": "FEATURED",
     "id": "retro-inventions"
