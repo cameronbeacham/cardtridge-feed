@@ -65,7 +65,7 @@ shows whatever it can, and each skipped entry is skipped on its own.
 | `title` | yes | string | Shown on the row. |
 | `url` | yes | string | Where the cartridge file is: relative to `feed.json` (preferred) or an absolute `https` URL. |
 | `description` | no | string | A short line under the title. |
-| `category` | no | string | Shown on the row, e.g. `History`. |
+| `category` | no | string | Groups the entry under a section heading, e.g. `History`. Sections follow the order each category first appears; case and surrounding spaces don't matter. Entries with none go under OTHER, last; a feed with no categories at all shows no headings. The featured entry is in no section and shows its category on its panel. |
 | `tags` | no | array of strings | For your own organizing; not shown yet. |
 | `cards` | no | whole number | The card count shown on the row. For display only. |
 | `updated` | no | string | When the cartridge last changed, e.g. `2026-12-14`. Drives UPDATE. See below. |
